@@ -39,3 +39,5 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
   </a>
 </p>
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Bikilaketema&theme=0)](https://git-wrapped.com/profiles/Bikilaketema)
